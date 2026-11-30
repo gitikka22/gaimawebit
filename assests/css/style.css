@@ -1,0 +1,139 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+
+
+.navbar {
+    border: 1px solid whitesmoke;
+    height: 80px;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: blue;
+
+}
+
+.logo {
+    border: 1px solid whitesmoke;
+    height: 100px;
+    width: 20%;
+    background-color: whitesmoke;
+    color: cadetblue;
+    margin-top: 10px;
+}
+
+.menu {
+    border: 1px solid whitesmoke;
+    height: 100px;
+    width: 60%;
+    background-color: whitesmoke;
+}
+
+.menu-set {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 25px;
+    padding-right: 90px;
+    list-style: none;
+
+}
+
+.a1 {
+    border: 1px solid whitesmoke;
+    height: 100px;
+    width: 20%;
+    background-color: whitesmoke;
+}
+
+button {
+    margin-top: 25px;
+    margin-left: 120px;
+    background-color: rgb(118, 159, 160);
+color: aliceblue;
+
+}
+
+.hero {
+    border: 1px solid whitesmoke;
+    height: 700px;
+    width: 100%;
+    background-image: url(../img/hero-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 1;
+    position: relative;
+
+}
+
+.a2 {
+    margin-top: 250px;
+    margin-left: 500px;
+}
+
+.d1 {
+    margin-left: 380px;
+    margin-top: 25px;
+    font-size: 30px;
+}
+
+.btn {
+    margin-left: 580px;
+    background-color: cadetblue;
+    font-size: 18px;
+    margin-top: 30px;
+   border-radius: 5px;
+   
+}
+
+.f1 {
+    margin-bottom: 10px;
+}
+
+.footer {
+    border: 1px solid whitesmoke;
+    height: 100px;
+    width: 300%;
+
+}
+
+.copy-righ {
+
+    height: 50px;
+    width: 100%;
+    padding-left: 550px;
+    padding-top: 25px;
+}
+
+.social-icon {
+
+    height: 50px;
+    width: 100%;
+    padding-left: 630px;
+    padding-top: 25px;
+}
+
+.last-desgin {
+
+    height: 50px;
+    width: 100%;
+    padding-left: 500px;
+    padding-top: 25px;
+}
+
+.last-desgin span {
+    color: cadetblue;
+
+}
